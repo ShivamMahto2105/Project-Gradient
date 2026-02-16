@@ -1,0 +1,94 @@
+ body {
+     background-image: linear-gradient(to right top,
+             #051937,
+             #004d7a,
+             #008793,
+             #00bf72,
+             #a8eb12);
+     font-family: 'Arial', sans-serif;
+     color: white;
+     text-align: center;
+     margin: 0;
+     padding: 0;
+     height: 100vh;
+     /* Full viewport height */
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     /* Center content vertically */
+     align-items: center;
+     /* Center content horizontally */
+     transition: background-image 0.5s ease-in-out;
+
+ }
+
+ section {
+     text-align: center;
+     padding: 20px;
+ }
+
+ div {
+     margin: 20px 0;
+ }
+
+ button {
+     border: none;
+     padding: 10px 20px;
+     margin: 10px;
+     border-radius: 50px;
+     color: #fff;
+     font-size: 16px;
+     cursor: pointer;
+     transition: all 0.2s ease-in-out;
+ }
+
+ #mybutton {
+     background-color: #4bc547;
+     box-shadow: 0px 0px 20px rgba(5, 25, 55, 0.5);
+     text-transform: uppercase;
+ }
+
+ #mybutton2 {
+     background-color: #fbd1d0;
+     box-shadow: 0px 0px 20px rgba(0, 135, 147, 0.5);
+     text-transform: uppercase;
+ }
+
+ button:hover {
+     transform: scale(1.1);
+     background-color: rgba(255, 255, 255, 0.2);
+ }
+
+ #clickToCopy {
+
+     margin: 10px 0;
+     font-size: 24px;
+ }
+
+ h2 {
+     margin-bottom: 30px;
+     /* Move the h1 slightly below */
+ }
+
+ .CopyCode {
+     background-color: rgba(0, 0, 0, 0.3);
+     padding: 10px;
+     border: 1px solid #fff;
+     border-radius: 3vh;
+     display: inline-block;
+     font-family: 'Courier New', Courier, monospace;
+ }
+
+ footer {
+     position: fixed;
+     /* Stick to the bottom of the viewport */
+     bottom: 0;
+     /* Stick to the bottom */
+     width: 100%;
+     /* Full width */
+     padding: 10px;
+     background-color: rgba(0, 0, 0, 0.4);
+     font-size: 14px;
+     color: white;
+     /* Ensure text is visible */
+ }
